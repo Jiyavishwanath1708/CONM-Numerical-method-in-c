@@ -28,9 +28,9 @@ Numerical integration is useful when finding the exact mathematical integration 
 
 | No. | Method | C Program |
 |---|---|---|
-| 13 | Trapezoidal Rule | [13_trapezodal(1).c](<13_trapezodal(1).c>) |
-| 14 | Simpson’s 1/3 Rule | [14_simpsons_1_3(1).c](<14_simpsons_1_3(1).c>) |
-| 15 | Simpson’s 3/8 Rule | [ 15_simpsons_3_8.c ] |
+| 13 | Trapezoidal Rule | [view code ](<13_trapezodal.c>) |
+| 14 | Simpson’s 1/3 Rule | [ view code ](<14_simpsons_1_3.c>) |
+| 15 | Simpson’s 3/8 Rule | [ view code](<15_simpsons_3_8.c>) |
 
 ## 🧮 Sample Inputs and Outputs
 
