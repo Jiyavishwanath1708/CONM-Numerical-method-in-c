@@ -33,8 +33,8 @@ These methods calculate approximate solutions when finding an exact mathematical
 
 | No. | Method | C Program |
 |---|---|---|
-| 16 | Euler’s Method | [ view code ](<16_eulers_method.c>) |
-| 17 | Runge-Kutta 4th Order | [ view code ](<17_RK4.c>) |
+| 16 | Euler’s Method | [ view code ](<16_eulers_method.C>) |
+| 17 | Runge-Kutta 4th Order | [ view code ](<17_RK4.C>) |
 | 18 | Modified Euler’s Method | [view code ](<18_modified_eulers.c>) |
 | 19 | Runge-Kutta 2nd Order | [ view code ](<19_RK2.c>) |
 
