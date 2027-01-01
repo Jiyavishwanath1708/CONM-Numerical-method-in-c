@@ -71,7 +71,7 @@ It provides a quick and simple estimate when the required value lies between two
 
 | No. | Method | Source Code |
 |---|---|---|
-| 01 | Newton Backward | [View Code](01_backword_interpolation.c) |
+| 01 | Newton Backward | [View Code](01_backward_interpolation.c) |
 | 02 | Newton Forward | [View Code](02_forward_interpolation.c) |
 | 03 | Lagrange | [View Code](03_lagrange_interpolation.c) |
 | 04 | Linear Interpolation | [View Code](04_linear_interpolation.c) |
