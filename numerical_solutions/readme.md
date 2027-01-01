@@ -1,4 +1,4 @@
-# 📘 Differential Equations (ODE) – Numerical Methods in C
+# 📘 Differential Equations (ODE) – Numerical Methods in c
 
 This folder contains C programs implementing numerical methods for solving ordinary differential equations (ODEs).
 
@@ -33,10 +33,10 @@ These methods calculate approximate solutions when finding an exact mathematical
 
 | No. | Method | C Program |
 |---|---|---|
-| 16 | Euler’s Method | 16_eulers_method.c |
-| 17 | Runge-Kutta 4th Order | 17_RK4.c |
-| 18 | Modified Euler’s Method | 18_modified_eulers.c |
-| 19 | Runge-Kutta 2nd Order | 19_RK2.c |
+| 16 | Euler’s Method | [ view code ](<16_eulers_method.c>) |
+| 17 | Runge-Kutta 4th Order | [ view code ](<17_RK4.c>) |
+| 18 | Modified Euler’s Method | [view code ](<18_modified_eulers.c>) |
+| 19 | Runge-Kutta 2nd Order | [ view code ](<19_RK2.c>) |
 
 ## 🧮 Sample Inputs and Outputs
 
