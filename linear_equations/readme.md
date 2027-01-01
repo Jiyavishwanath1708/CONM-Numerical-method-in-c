@@ -37,10 +37,10 @@ These methods are useful for finding unknown values in mathematical and engineer
 
 | No. | Method | C Program |
 |---|---|---|
-| 09 | Gauss Elimination | [09_gauss_elimination(1).c](<09_gauss_elimination(1).c>) |
-| 10 | Gauss-Seidel | [10_guass_seidel(1).c](<10_guass_seidel(1).c>) |
-| 11 | Jacobi Method | [11_jacobi_method(1).C](<11_jacobi_method(1).C>) |
-| 12 | Partial Pivoting | [12_partial_pivoting(1).c](<12_partial_pivoting(1).c>) |
+| 09 | Gauss Elimination | [ view code ](<09_gauss_elimination.c>) |
+| 10 | Gauss-Seidel | [ view code ](<10_guass_seidel.c>) |
+| 11 | Jacobi Method | [ view code ](<11_jacobi_method.C>) |
+| 12 | Partial Pivoting | [ view code ](<12_partial_pivoting.c>) |
 
 ## 🧮 Sample Problem
 
