@@ -1,6 +1,6 @@
 # 📘 CONM – Numerical Methods in C
 
-A collection of **18 C programs** implementing numerical methods studied in Computer Oriented Numerical Methods (CONM) as part of the BSc IT curriculum.
+A collection of **19 C programs** implementing numerical methods studied in Computer Oriented Numerical Methods (CONM) as part of the BSc IT curriculum.
 
 ## 📚 Topics Covered
 
@@ -77,7 +77,7 @@ CONM-Numerical-method-in-c/
     ├── README.md
     ├── 16_eulers_method.C
     ├── 17_RK4.C
-    ├── 18_RK2.c
+    ├── 19_RK2.c
     └── 18_modified_eulers.c
 ├── LICENSE
 └── README.md
